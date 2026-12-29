@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://voltmediatorfix.github.io/apex-legends-recoil-pattern-trainer-recoil-pa/sitemap.xml
